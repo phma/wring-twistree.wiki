@@ -29,7 +29,7 @@ These algorithms are developed together because they share the keying algorithm,
 Lorem ipsum dolor sit amet.
 
 **Use Cases:**
-- Ne igyál előre a medve bőrére
+- Randomness extractor: Take raw data, encrypt with Wring, and chop down to an estimate of the entropy therein.
 - En una guarida de matacacatas
 - Didon dîna dit-on du dos d'un dodu dindon
 - El volcán de Parangaricutirimícuaro
@@ -39,8 +39,8 @@ Lorem ipsum dolor sit amet.
 Lorem ipsum dolor sit amet.
 
 **Use Cases:**
-- Ne igyál előre a medve bőrére
-- En una guarida de matacacatas
+- Generate an RSA key or Diffie-Hellman field from a seed with the needed entropy: Make a PRNG by hashing the seed using a counter as key, then pick numbers until you find a prime.
+- Verify a key exchange: Hash the long bytestring with "Alice", "Bob", and "" as keys, exchange two hashes, and use the third as key.
 - Didon dîna dit-on du dos d'un dodu dindon
 - El volcán de Parangaricutirimícuaro
 
